@@ -133,7 +133,7 @@ SPDX-License-Identifier: CC0-1.0
 * 1970 \- [National Oceanic and Atmospheric Administration (NOAA)](https://en.wikipedia.org/wiki/National_Oceanic_and_Atmospheric_Administration) formed
 * 1970 \- [ISO 3166](https://en.wikipedia.org/wiki/ISO_3166-1_numeric) numeric country codes
 * 1971 \- [Intel 4004](https://en.wikipedia.org/wiki/Central_processing_unit#Microprocessors) \- First commercially available microprocessor
-* 1972 \- [Landsat 1](https://en.wikipedia.org/wiki/Landsat_1) launched \- unofficially the beginning of the Earth Observing (EO) era
+* 1972 \- [Landsat 1](https://en.wikipedia.org/wiki/Landsat_1) launched \- unofficially the beginning of the Earth Observing (EO) era. Formerly named Earth Resources Technology Satellite (ERTS-A or ERTS-1).
 * 1972 \- [C (programming language)](https://en.wikipedia.org/wiki/C_\(programming_language\)) first appeared
 * 1972 \- [Apollo 17](https://en.wikipedia.org/wiki/Apollo_17) \- last time people were on the moon; [Jack Schmitt](https://en.wikipedia.org/wiki/Harrison_Schmitt) was first geologist on the moon
 * 1973 \- [Unix](https://en.wikipedia.org/wiki/Unix) first release
@@ -150,6 +150,7 @@ SPDX-License-Identifier: CC0-1.0
 * 1977 \- [Interactive Data Language (IDL)](https://en.wikipedia.org/wiki/IDL_\(programming_language\))
 * 1977 \- [First map of the entire ocean floor](https://en.wikipedia.org/wiki/Marie_Tharp)
 * 1977 \- [Parsons and Sclater](https://doi.org/10.1029%2Fjb082i005p00803)\- ocean floor bathymetry and heat flow with age
+* 1978 - [Landsat 3](https://en.wikipedia.org/wiki/Landsat_3) launched.
 * 1978 \- [Global Positioning System (GPS)](https://en.wikipedia.org/wiki/Global_Positioning_System) first satellite launched
 * 1978 \- TIN,T. K. Peucker, R. J. Fowler, J. J. Little, and D. M. Mark. The triangulated irregular network. In Proc. of the Digital Terrain Models Symp., pages 516-532, St. Louis, MO, 1978\. \[[pdf](https://cartogis.org/docs/proceedings/archive/auto-carto-4-vol-2/pdf/the-triangulated-irregular-network.pdf)\]
 * 1978 \- [TMS5100 first DSP chip \- Speak and Spell](https://en.wikipedia.org/wiki/Texas_Instruments_LPC_Speech_Chips)
@@ -174,12 +175,14 @@ SPDX-License-Identifier: CC0-1.0
 * 1983 \- [Db2](https://en.wikipedia.org/wiki/IBM_Db2) first release
 * 1983 \- [Forward and inverse cartographic projection procedures](https://pubs.er.usgs.gov/publication/ofr83625) published by Gerald Evenden \- the start of [PROJ](https://en.wikipedia.org/wiki/PROJ)
 * 1984? CHS and Oracle do custom spatial app with the Oracle database
+* 1984 - [Landsat 4](https://en.wikipedia.org/wiki/Landsat_4) launched.
 * 1984 \- [X Window System](https://en.wikipedia.org/wiki/X_Window_System)
 * 1984 \- [GRASS GIS](https://en.wikipedia.org/wiki/GRASS_GIS) Released by the Army Corps of Engineers (ACOE)
 * 1984 \- [NMEA\_0183](https://en.wikipedia.org/wiki/NMEA_0183) first released
 * 1984 \- [WGS84](https://en.wikipedia.org/wiki/World_Geodetic_System#WGS84) / [Earth Gravitational Model 1984 (EGM84)](https://en.wikipedia.org/wiki/Earth_Gravitational_Model)
 * 1984 \- [Apple Macintosh](https://en.wikipedia.org/wiki/Mac_\(computer\)) initial release
 * 1984-03 \- [Landsat-5](https://en.wikipedia.org/wiki/Landsat_5) launched - will become the longest serving Earth observation satellite, becoming [decommissioned](https://www.usgs.gov/landsat-missions/final-journey-landsat-5-decommissioning-story) 29 years later in 2013
+* 1984 - [Commercial Space Launch Act](https://en.wikipedia.org/wiki/Commercial_Space_Launch_Act_of_1984)
 * 1985 \- [GEOdetic SATellite (GEOSAT)](https://en.wikipedia.org/wiki/Geosat) launched
 * 1985 \- [Cellular telephone](https://en.wikipedia.org/wiki/Mobile_telephony) first introduced
 * 1985 \- [Intergraph](https://en.wikipedia.org/wiki/Intergraph) IGDS CAD based GIS
@@ -222,6 +225,7 @@ SPDX-License-Identifier: CC0-1.0
 * 1992 \- [Terralens](https://www.kongsberggeospatial.com/terralens-gis-mapping-sdk) from [Kongsberg Geospatial](https://en.wikipedia.org/wiki/Kongsberg_Geospatial) formerly InterMAPhics
 * 1992 \- [TOPEX/Poseidon](https://en.wikipedia.org/wiki/TOPEX/Poseidon) launched
 * 1992 \- NOAA [Horizontal Time-Dependent Positioning (HTDP)](https://github.com/noaa-ngs/HTDP) 1.0 released
+* 1992 - Land Remote Sensing Policy Act of 1992 (Public Law 102-555)
 * 1993 \- [Virtual Environments for Vehicle Interfaces (VEVI)](https://www.ri.cmu.edu/pub_files/pub1/hine_b_1995_1/hine_b_1995_1.pdf) at NASA Ames
 * 1993 \- [Xerox PARC Map Viewer](https://en.wikipedia.org/wiki/Web_mapping#History), The first mapserver based on CGI/Perl
 * 1993 \- [R (programming language)](https://en.wikipedia.org/wiki/R_\(programming_language\)) first appeared
@@ -278,6 +282,7 @@ SPDX-License-Identifier: CC0-1.0
 * 1999 \- [Ikonos](https://en.wikipedia.org/wiki/Ikonos) satellite
 * 1999 \- [Well-known text representation of coordinate reference systems](https://en.wikipedia.org/wiki/Well-known_text_representation_of_coordinate_reference_systems) (WKT)
 * 1999 \- [Moderate Resolution Imaging Spectroradiometer (MODIS)](https://en.wikipedia.org/wiki/Moderate_Resolution_Imaging_Spectroradiometer) on Terra
+* 1999 - [Landsat 7](https://en.wikipedia.org/wiki/Landsat_7) launched
 * 2000 \- [SQLite](https://en.wikipedia.org/wiki/SQLite) initial release
 * 2000 \- [Earth Observing-1 (EO-1)](https://en.wikipedia.org/wiki/Earth_Observing-1) launched with Hyperion imaging spectrometer
 * 2000 \- [BeiDou](https://en.wikipedia.org/wiki/BeiDou) first satellite launched
@@ -353,6 +358,7 @@ SPDX-License-Identifier: CC0-1.0
 * 2008 \- [Open Data Kit (ODK)](https://en.wikipedia.org/wiki/ODK_\(software\)) founded
 * 2008 \- [INaturalist](https://en.wikipedia.org/wiki/INaturalist) launched
 * 2008 \- [GeoEye-1](https://en.wikipedia.org/wiki/GeoEye-1) satellite launch
+* 2008 - [Landsat archive becomes free](https://greatdataproducts.com/episodes/2026/11/landsat/interactive/)
 * 2009 \- [WorldView-2](https://en.wikipedia.org/wiki/WorldView-2) satellite launch
 * 2009 \- [The KML Handbook](https://www.google.com/books/edition/The_KML_Handbook/V50sAQAAMAAJ?hl=en) by Josie Wernecke published
 * 2009 \- [CC0 license](https://en.wikipedia.org/wiki/Creative_Commons_license) released
@@ -389,6 +395,7 @@ SPDX-License-Identifier: CC0-1.0
 * 2012 \- [Michael Jones (MTJ) keynote talk](https://youtu.be/Dk3IIOimGwE?si=4aK4WlvgtmQsSFif) \- Google Chief Technology Advocate about the future of spatial
 * 2013 \- [All the Ships](http://youtu.be/MT7cd4M9vzs) \- Google I/O talk about Geospatial in Google Cloud
 * 2013 \- Earth Engine Timelapse first release
+* 2013-02 - [Landsat 8](https://en.wikipedia.org/wiki/Landsat_8) launched
 * 2013-03 \- [What3Words](https://en.wikipedia.org/wiki/What3words)
 * 2013-06 \- [maplibre-gl-js](https://github.com/maplibre/maplibre-gl-js) first commit (as mapbox-gl-js)
 * 2013-06 \- [geopandas](https://github.com/geopandas/geopandas) first commit
