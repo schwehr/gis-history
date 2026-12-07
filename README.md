@@ -166,6 +166,7 @@ SPDX-License-Identifier: CC0-1.0
 * 1981 \- [Silicon Graphics](https://en.wikipedia.org/wiki/Silicon_Graphics) founded
 * 1981 \- [Flexible Image Transport System (FITS)](https://en.wikipedia.org/wiki/FITS) first released
 * 1981 \- [Random sample consensus (RANSAC)](https://en.wikipedia.org/wiki/Random_sample_consensus) algorithm published
+* 1982 - [Consultative Committee for Space Data Systems (CCSDS)](https://en.wikipedia.org/wiki/Consultative_Committee_for_Space_Data_Systems) founded.
 * 1982 \- [PostScript](https://en.wikipedia.org/wiki/PostScript) \- page description language
 * 1982 \- [GLONASS](https://en.wikipedia.org/wiki/GLONASS) Russian GNSS system first launch
 * 1982 \- ESRI Arc/Info released
@@ -175,6 +176,7 @@ SPDX-License-Identifier: CC0-1.0
 * 1983 \- [Db2](https://en.wikipedia.org/wiki/IBM_Db2) first release
 * 1983 \- [Forward and inverse cartographic projection procedures](https://pubs.er.usgs.gov/publication/ofr83625) published by Gerald Evenden \- the start of [PROJ](https://en.wikipedia.org/wiki/PROJ)
 * 1984? CHS and Oracle do custom spatial app with the Oracle database
+* 1984 - [CCSDS Telemetry Channel Coding 101.0-B-1](https://ccsds.org/Pubs/101x0b3s.pdf) and [CCSDS Packet Telemetry 102.0-B-4](https://ccsds.org/Pubs/102x0b4s.pdf) published.
 * 1984 - [Landsat 4](https://en.wikipedia.org/wiki/Landsat_4) launched.
 * 1984 \- [X Window System](https://en.wikipedia.org/wiki/X_Window_System)
 * 1984 \- [GRASS GIS](https://en.wikipedia.org/wiki/GRASS_GIS) Released by the Army Corps of Engineers (ACOE)
