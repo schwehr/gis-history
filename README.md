@@ -133,7 +133,7 @@ SPDX-License-Identifier: CC0-1.0
 * 1970 \- [National Oceanic and Atmospheric Administration (NOAA)](https://en.wikipedia.org/wiki/National_Oceanic_and_Atmospheric_Administration) formed
 * 1970 \- [ISO 3166](https://en.wikipedia.org/wiki/ISO_3166-1_numeric) numeric country codes
 * 1971 \- [Intel 4004](https://en.wikipedia.org/wiki/Central_processing_unit#Microprocessors) \- First commercially available microprocessor
-* 1972 \- [Landsat 1](https://en.wikipedia.org/wiki/Landsat_1) launched \- unofficially the beginning of the Earth Observing (EO) era
+* 1972 \- [Landsat 1](https://en.wikipedia.org/wiki/Landsat_1) launched \- unofficially the beginning of the Earth Observing (EO) era. Formerly named Earth Resources Technology Satellite (ERTS-A or ERTS-1).
 * 1972 \- [C (programming language)](https://en.wikipedia.org/wiki/C_\(programming_language\)) first appeared
 * 1972 \- [Apollo 17](https://en.wikipedia.org/wiki/Apollo_17) \- last time people were on the moon; [Jack Schmitt](https://en.wikipedia.org/wiki/Harrison_Schmitt) was first geologist on the moon
 * 1973 \- [Unix](https://en.wikipedia.org/wiki/Unix) first release
@@ -150,6 +150,7 @@ SPDX-License-Identifier: CC0-1.0
 * 1977 \- [Interactive Data Language (IDL)](https://en.wikipedia.org/wiki/IDL_\(programming_language\))
 * 1977 \- [First map of the entire ocean floor](https://en.wikipedia.org/wiki/Marie_Tharp)
 * 1977 \- [Parsons and Sclater](https://doi.org/10.1029%2Fjb082i005p00803)\- ocean floor bathymetry and heat flow with age
+* 1978 - [Landsat 3](https://en.wikipedia.org/wiki/Landsat_3) launched.
 * 1978 \- TIN,T. K. Peucker, R. J. Fowler, J. J. Little, and D. M. Mark. The triangulated irregular network. In Proc. of the Digital Terrain Models Symp., pages 516-532, St. Louis, MO, 1978\. \[[pdf](https://cartogis.org/docs/proceedings/archive/auto-carto-4-vol-2/pdf/the-triangulated-irregular-network.pdf)\]
 * 1978 \- [NAVSTAR Block 1](https://en.wikipedia.org/wiki/List_of_GPS_satellites) First [Global Positioning System (GPS)](https://en.wikipedia.org/wiki/Global_Positioning_System) Satellites launched
 * 1978 \- [TMS5100 first DSP chip \- Speak and Spell](https://en.wikipedia.org/wiki/Texas_Instruments_LPC_Speech_Chips)
@@ -165,6 +166,7 @@ SPDX-License-Identifier: CC0-1.0
 * 1981 \- [Silicon Graphics](https://en.wikipedia.org/wiki/Silicon_Graphics) founded
 * 1981 \- [Flexible Image Transport System (FITS)](https://en.wikipedia.org/wiki/FITS) first released
 * 1981 \- [Random sample consensus (RANSAC)](https://en.wikipedia.org/wiki/Random_sample_consensus) algorithm published
+* 1982 - [Consultative Committee for Space Data Systems (CCSDS)](https://en.wikipedia.org/wiki/Consultative_Committee_for_Space_Data_Systems) founded.
 * 1982 \- [PostScript](https://en.wikipedia.org/wiki/PostScript) \- page description language
 * 1982 \- [GLONASS](https://en.wikipedia.org/wiki/GLONASS) Russian GNSS system first launch
 * 1982 \- ESRI Arc/Info released
@@ -174,12 +176,15 @@ SPDX-License-Identifier: CC0-1.0
 * 1983 \- [Db2](https://en.wikipedia.org/wiki/IBM_Db2) first release
 * 1983 \- [Forward and inverse cartographic projection procedures](https://pubs.er.usgs.gov/publication/ofr83625) published by Gerald Evenden \- the start of [PROJ](https://en.wikipedia.org/wiki/PROJ)
 * 1984? CHS and Oracle do custom spatial app with the Oracle database
+* 1984 - [CCSDS Telemetry Channel Coding 101.0-B-1](https://ccsds.org/Pubs/101x0b3s.pdf) and [CCSDS Packet Telemetry 102.0-B-4](https://ccsds.org/Pubs/102x0b4s.pdf) published.
+* 1984 - [Landsat 4](https://en.wikipedia.org/wiki/Landsat_4) launched.
 * 1984 \- [X Window System](https://en.wikipedia.org/wiki/X_Window_System)
 * 1984 \- [GRASS GIS](https://en.wikipedia.org/wiki/GRASS_GIS) Released by the Army Corps of Engineers (ACOE)
 * 1984 \- [NMEA\_0183](https://en.wikipedia.org/wiki/NMEA_0183) first released
 * 1984 \- [WGS84](https://en.wikipedia.org/wiki/World_Geodetic_System#WGS84) / [Earth Gravitational Model 1984 (EGM84)](https://en.wikipedia.org/wiki/Earth_Gravitational_Model)
 * 1984 \- [Apple Macintosh](https://en.wikipedia.org/wiki/Mac_\(computer\)) initial release
 * 1984-03 \- [Landsat-5](https://en.wikipedia.org/wiki/Landsat_5) launched - will become the longest serving Earth observation satellite, becoming [decommissioned](https://www.usgs.gov/landsat-missions/final-journey-landsat-5-decommissioning-story) 29 years later in 2013
+* 1984 - [Commercial Space Launch Act](https://en.wikipedia.org/wiki/Commercial_Space_Launch_Act_of_1984)
 * 1985 \- [GEOdetic SATellite (GEOSAT)](https://en.wikipedia.org/wiki/Geosat) launched
 * 1985 \- [Cellular telephone](https://en.wikipedia.org/wiki/Mobile_telephony) first introduced
 * 1985 \- [Intergraph](https://en.wikipedia.org/wiki/Intergraph) IGDS CAD based GIS
@@ -223,6 +228,7 @@ SPDX-License-Identifier: CC0-1.0
 * 1992 \- [Terralens](https://www.kongsberggeospatial.com/terralens-gis-mapping-sdk) from [Kongsberg Geospatial](https://en.wikipedia.org/wiki/Kongsberg_Geospatial) formerly InterMAPhics
 * 1992 \- [TOPEX/Poseidon](https://en.wikipedia.org/wiki/TOPEX/Poseidon) launched
 * 1992 \- NOAA [Horizontal Time-Dependent Positioning (HTDP)](https://github.com/noaa-ngs/HTDP) 1.0 released
+* 1992 - Land Remote Sensing Policy Act of 1992 (Public Law 102-555)
 * 1993 \- [Virtual Environments for Vehicle Interfaces (VEVI)](https://www.ri.cmu.edu/pub_files/pub1/hine_b_1995_1/hine_b_1995_1.pdf) at NASA Ames
 * 1993 \- [Xerox PARC Map Viewer](https://en.wikipedia.org/wiki/Web_mapping#History), The first mapserver based on CGI/Perl
 * 1993 \- [R (programming language)](https://en.wikipedia.org/wiki/R_\(programming_language\)) first appeared
@@ -279,6 +285,7 @@ SPDX-License-Identifier: CC0-1.0
 * 1999 \- [Ikonos](https://en.wikipedia.org/wiki/Ikonos) satellite
 * 1999 \- [Well-known text representation of coordinate reference systems](https://en.wikipedia.org/wiki/Well-known_text_representation_of_coordinate_reference_systems) (WKT)
 * 1999 \- [Moderate Resolution Imaging Spectroradiometer (MODIS)](https://en.wikipedia.org/wiki/Moderate_Resolution_Imaging_Spectroradiometer) on Terra
+* 1999 - [Landsat 7](https://en.wikipedia.org/wiki/Landsat_7) launched
 * 2000 \- [SQLite](https://en.wikipedia.org/wiki/SQLite) initial release
 * 2000 \- [Earth Observing-1 (EO-1)](https://en.wikipedia.org/wiki/Earth_Observing-1) launched with Hyperion imaging spectrometer
 * 2000 \- [BeiDou](https://en.wikipedia.org/wiki/BeiDou) first satellite launched
@@ -358,6 +365,7 @@ SPDX-License-Identifier: CC0-1.0
 * 2008 \- [Open Data Kit (ODK)](https://en.wikipedia.org/wiki/ODK_\(software\)) founded
 * 2008 \- [INaturalist](https://en.wikipedia.org/wiki/INaturalist) launched
 * 2008 \- [GeoEye-1](https://en.wikipedia.org/wiki/GeoEye-1) satellite launch
+* 2008 - [Landsat archive becomes free](https://greatdataproducts.com/episodes/2026/11/landsat/interactive/)
 * 2009 \- [WorldView-2](https://en.wikipedia.org/wiki/WorldView-2) satellite launch
 * 2009 \- [The KML Handbook](https://www.google.com/books/edition/The_KML_Handbook/V50sAQAAMAAJ?hl=en) by Josie Wernecke published
 * 2009 \- [CC0 license](https://en.wikipedia.org/wiki/Creative_Commons_license) released
@@ -395,6 +403,7 @@ SPDX-License-Identifier: CC0-1.0
 * 2012 \- [Michael Jones (MTJ) keynote talk](https://youtu.be/Dk3IIOimGwE?si=4aK4WlvgtmQsSFif) \- Google Chief Technology Advocate about the future of spatial
 * 2013 \- [All the Ships](http://youtu.be/MT7cd4M9vzs) \- Google I/O talk about Geospatial in Google Cloud
 * 2013 \- Earth Engine Timelapse first release
+* 2013-02 - [Landsat 8](https://en.wikipedia.org/wiki/Landsat_8) launched
 * 2013-03 \- [What3Words](https://en.wikipedia.org/wiki/What3words)
 * 2013-06 \- [maplibre-gl-js](https://github.com/maplibre/maplibre-gl-js) first commit (as mapbox-gl-js)
 * 2013-06 \- [geopandas](https://github.com/geopandas/geopandas) first commit
@@ -441,27 +450,55 @@ SPDX-License-Identifier: CC0-1.0
 * 2020-03 \- [geemap](https://github.com/gee-community/geemap) [first commit](https://github.com/gee-community/geemap/commit/d8d006d54da3978b8ed8060faeca593868d74904)
 * 2020-04 \- [MS Planetary Computer announced](https://blogs.microsoft.com/blog/2020/04/15/a-healthy-society-requires-a-healthy-planet/)
 * 2020-04 \- [GeoArrow](https://github.com/geoarrow/geoarrow) started
+* 2020-06 \- [BeiDou-3 (BDS-3)](https://en.wikipedia.org/wiki/BeiDou#BeiDou-3) final satellite launched, completing the global GNSS constellation; [commissioned](https://web.archive.org/web/20261016233645/http://en.beidou.gov.cn/WHATSNEWS/202008/t20200803_21013.html) 2020-07
+* 2020-07 \- NOAA relaxed the [Kyl–Bingaman Amendment](https://en.wikipedia.org/wiki/Kyl%E2%80%93Bingaman_Amendment) resolution limit on US-licensed commercial satellite imagery of Israel from 2.0 m to 0.4 m ground sample distance (GSD) ([85 FR 44059](https://www.govinfo.gov/content/pkg/FR-2020-07-21/pdf/2020-15770.pdf))
+* 2020-11 \- [Sentinel-6 Michael Freilich](https://en.wikipedia.org/wiki/Sentinel-6_Michael_Freilich) ocean radar altimetry satellite launched, continuing the TOPEX/Poseidon and Jason sea-level record
+* 2020-12 \- [Landsat Collection 2](https://registry.opendata.aws/usgs-landsat/) released by USGS: global Level-2 surface reflectance and temperature back to 1982 as Cloud-Optimized GeoTIFFs (COGs) in commercial cloud storage
 * 2021 \- [Pleiades Neo](https://space.skyrocket.de/doc_sdat/pleiades-neo.htm) satellite launch
 * 2021 \- [geoparquet](https://github.com/opengeospatial/geoparquet) spec first commit
 * 2021 \- [felt.com](http://felt.com) [founded](https://www.linkedin.com/company/feltmaps/about/)
+* 2021-02 - [PMTiles](https://github.com/protomaps/PMTiles) [first commit](https://github.com/protomaps/PMTiles/commit/0a34788a92fe3bf9142ab5afe2c9fde735e60e05) - single-file cloud-native archive format for pyramid-tiled map data
+* 2021-03 - [leafmap](https://github.com/opengeos/leafmap) [first commit](https://github.com/opengeos/leafmap/commit/ab102e901aa63002f1b55f9ca35ea23cc5ab0657)
 * 2021-05 \- [STAC Spec 1.0.0](https://github.com/radiantearth/stac-spec/commit/789e90fba4c7119bc925d26f75f47bacf44c91e6) released
 * 2021-05 \- [TorchGeo](https://github.com/microsoft/torchgeo)
+* 2021-07 - [Google Open Buildings](https://research.google/blog/mapping-africas-buildings-with-satellite-imagery/) of footprints across Africa from satellite imagery [[paper](https://arxiv.org/abs/2107.12283)]
+* 2021-09 - [Landsat 9](https://en.wikipedia.org/wiki/Landsat_9) satellite launched by NASA/USGS carrying the 14-bit Operational Land Imager 2 (OLI-2) and Thermal Infrared Sensor 2 (TIRS-2)
 * 2021-10 \- [GitHub Copilot](https://en.wikipedia.org/wiki/GitHub_Copilot)
 * 2021 \- [Cloud Optimized Point Cloud (COPC)](https://copc.io/) specification 1.0
+* 2022-04 \- [ITRF2020](https://doi.org/10.1007/s00190-023-01738-w) International Terrestrial Reference Frame realization released by IERS/IGN, adding seasonal station-motion modeling and refined post-seismic deformation models
 * 2022-06 \- [Earth Engine github catalog created](https://github.com/google/earthengine-catalog/commit/7f4a8479f799794c682eb5123ae8499386b04b0e)
 * 2022-06 \- [Dynamic World](https://blog.google/products/earth/dynamic-world-land-cover-data/) dynamically updated land cover data launched
 * 2022-06 \- [Earth Engine GA for commercial use](https://earthengine.google.com/commercial/) in Google Cloud
 * 2022-07 \- [EMIT](https://earth.jpl.nasa.gov/emit/mission/about/) hyperspectral instrument launched, as the first of NASA's two currently operating hyperspectral missions (the other being PACE)
 * 2022-11 \- [ChatGPT](https://en.wikipedia.org/wiki/ChatGPT) first release
+* 2022-11 \- [CGPM Resolution 4](https://www.bipm.org/en/cgpm-2022/resolution-4) decided to increase the |UT1-UTC| limit by 2035, suspending UTC leap seconds for at least a century
+* 2022-12 \- [Surface Water and Ocean Topography (SWOT)](https://swot.jpl.nasa.gov/) NASA/CNES wide-swath Ka-band radar interferometry (`KaRIn`) satellite launched for the first global survey of surface water and fine-scale ocean surface topography
+* 2023-01 \- [Galileo High Accuracy Service (HAS)](https://www.euspa.europa.eu/newsroom-events/news/galileo-high-accuracy-service-goes-live) Initial Service declared \- first free, global, decimetre-level precise point positioning (PPP) corrections broadcast on Galileo E6-B ([GSC](https://www.gsc-europa.eu/galileo/services/galileo-high-accuracy-service-has))
+* 2023-04 \- [DuckDB Spatial extension](https://duckdb.org/2023/04/28/spatial) introduced \- Simple Features GEOMETRY type, GEOS/PROJ functions, and GDAL-backed I/O in DuckDB ([repo](https://github.com/duckdb/duckdb-spatial))
 * 2023-06 \- [Earth Engine github catalog](https://github.com/google/earthengine-catalog) with STAC Jsonnet \+ checker launched [ec323513](https://github.com/google/earthengine-catalog/commit/ec3235137daec43a01c6b065bd9738fbe5134314)
+* 2023-09 \- [GeoParquet 1.0.0](https://github.com/opengeospatial/geoparquet/releases/tag/v1.0.0) specification released
 * 2023-10 \- [Overture](https://github.com/orgs/OvertureMaps) Maps first commit \-TODO fact check
 * 2024 \- [Maxar Legion](https://space.skyrocket.de/doc_sdat/worldview-legion.htm) satellites launched
 * 2024-02 \- [PACE](https://en.wikipedia.org/wiki/Plankton,_Aerosol,_Cloud,_ocean_Ecosystem) satellite launched, becoming first civilian satellite to provide ~daily hyperspectral coverage of the entire globe
+* 2024-03 \- [MethaneSAT](https://en.wikipedia.org/wiki/MethaneSAT) launched
 * 2024-05 \- [Clay 1.0](https://www.linkedin.com/posts/nasonurb_satsummit2024-satellitetechnology-eomodels-activity-7194667484413661184-cLxE/?utm_source=share&utm_medium=member_android) large earth foundation model from [Made with Clay](https://madewithclay.org/) open source, open data
+* 2024-06 \- [GeoPandas 1.0.0](https://github.com/geopandas/geopandas/releases/tag/v1.0.0) released
+
 * 2024-08 \- [STAC Spec 1.1.0](https://github.com/radiantearth/stac-spec/commit/590e39270f39646c5a7262e56e39e267eac0a7bb)
 * 2024-08 \- [STAC GeoParquet](https://x.com/cloudnativegeo/status/1829529922618130729)
 * 2024-09 \- [EE Python client version 1.0 launched](https://github.com/google/earthengine-api/releases/tag/v1.0.0)
 * 2024-10 \- [IceChunk](https://earthmover.io/blog/icechunk/) released
 * 2024-11 \- [Mapping the ionosphere with millions of phones](https://doi.org/10.1038/s41586-024-08072-x)
+* 2024-12 \- [GenCast](https://doi.org/10.1038/s41586-024-08252-9) published in Nature, a Google DeepMind diffusion-model ensemble weather forecast that beats ECMWF ENS on 97.2% of targets out to 15 days
+* 2024-12 \- [NOAA ends traditional paper nautical charts](https://nauticalcharts.noaa.gov/charts/farewell-to-traditional-nautical-charts.html) in favor of Electronic Navigational Charts (ENCs)
 * 2025-04 \- [Biomass](https://en.wikipedia.org/wiki/Biomass_(satellite)) satellite launched, as the world's first [civilian] P-band radar satellite
+* 2025-07 - [Sentinel-4](https://en.wikipedia.org/wiki/Sentinel-4) launched on [MTG-S1](https://en.wikipedia.org/wiki/Meteosat_Third_Generation), carrying Europe's first geostationary air-quality spectrometer and hyperspectral infrared sounder
+* 2025-07 - [NISAR](https://en.wikipedia.org/wiki/NISAR_(satellite)) (NASA-ISRO Synthetic Aperture Radar) satellite launched, the first free-flying Earth observation satellite carrying dual-frequency L-band and S-band SAR
+* 2025-11 - [Sentinel-6B](https://en.wikipedia.org/wiki/Sentinel-6B) radar altimeter satellite launched, continuing the sea level record started by TOPEX/Poseidon in 1992
+* 2026-01 \- [S-100 ECDIS](https://wwwcdn.imo.org/localresources/en/KnowledgeCentre/IndexofIMOResolutions/MSCResolutions/MSC.530(106).pdf) permitted on ships
+ under IMO resolution MSC.530(106) as [IHO S-100](https://iho.int/en/s-100-standards-in-force-0) Phase 1 operational product specifications (including S-101
+ENCs, S-102, S-104, and S-111) enter into force
+* 2026-03 \- [QGIS 4.0](https://blog.qgis.org/2026/03/09/qgis-4.0-norrk%C3%B6ping-is-released/) "Norrköping" released
 * 2026-05 \- [GeoLibre](https://github.com/opengeos/GeoLibre) initial commit
+* 2026-10 \- [Even Rouault leaves GDAL PSC Chair](https://lists.osgeo.org/pipermail/gdal-dev/2026-November/061790.html) and open source in general.
+* 2026-11 \- [GeoParquet 2.0.0](https://github.com/opengeospatial/geoparquet/releases/tag/v2.0.0) released
