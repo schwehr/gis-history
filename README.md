@@ -150,9 +150,8 @@ SPDX-License-Identifier: CC0-1.0
 * 1977 \- [Interactive Data Language (IDL)](https://en.wikipedia.org/wiki/IDL_\(programming_language\))
 * 1977 \- [First map of the entire ocean floor](https://en.wikipedia.org/wiki/Marie_Tharp)
 * 1977 \- [Parsons and Sclater](https://doi.org/10.1029%2Fjb082i005p00803)\- ocean floor bathymetry and heat flow with age
-* 1978 \- [Global Positioning System (GPS)](https://en.wikipedia.org/wiki/Global_Positioning_System) first satellite launched
 * 1978 \- TIN,T. K. Peucker, R. J. Fowler, J. J. Little, and D. M. Mark. The triangulated irregular network. In Proc. of the Digital Terrain Models Symp., pages 516-532, St. Louis, MO, 1978\. \[[pdf](https://cartogis.org/docs/proceedings/archive/auto-carto-4-vol-2/pdf/the-triangulated-irregular-network.pdf)\]
-* 1978 \- [NAVSTAR Block 1](https://en.wikipedia.org/wiki/List_of_GPS_satellites) First GPS Satellites launched
+* 1978 \- [NAVSTAR Block 1](https://en.wikipedia.org/wiki/List_of_GPS_satellites) First [Global Positioning System (GPS)](https://en.wikipedia.org/wiki/Global_Positioning_System) Satellites launched
 * 1978 \- [TMS5100 first DSP chip \- Speak and Spell](https://en.wikipedia.org/wiki/Texas_Instruments_LPC_Speech_Chips)
 * 1978 \- [Berkeley Standard Distribution (BSD)](https://en.wikipedia.org/wiki/Berkeley_Software_Distribution) first release
 * 1979 \- [CARIS](https://en.wikipedia.org/wiki/Teledyne_CARIS) formed from University of New Brunswick \- Computer Aided Resource Information System
@@ -288,17 +287,16 @@ SPDX-License-Identifier: CC0-1.0
 * 2000 \- [JTS](https://en.wikipedia.org/wiki/JTS_Topology_Suite) funded
 * 2000? \- [Wardriving](https://en.wikipedia.org/wiki/Wardriving) first done to map out the location of WiFi base stations
 * 2000 \- [Subversion](https://en.wikipedia.org/wiki/Apache_Subversion) initial release
-* 2000 \- [Selective Availability (SA) disabled](https://en.wikipedia.org/wiki/Global_Positioning_System#Overview) for GPS \- [https://www.gps.gov/systems/gps/modernization/sa/](https://www.gps.gov/systems/gps/modernization/sa/)
 * 2000 \- [GDAL](https://en.wikipedia.org/wiki/GDAL) first release
 * 2000 \- [Geography Markup Language (GML)](https://en.wikipedia.org/wiki/Geography_Markup_Language) initial release
 * 2000 \- [Hydrographic Surveys Specifications and Deliverables (HSSD)](https://www.nauticalcharts.noaa.gov/publications/docs/standards-and-requirements/specs/HSSD_2022.pdf) from NOAA first released
 * 2000 \- [Information Visualization: Perception for Design](https://books.google.com/books/about/Information_Visualization.html?id=qFmS95vf6H8C&source=kp_book_description) by [Colin Ware](https://en.wikipedia.org/wiki/Colin_Ware)
 * 2000 \- [Coin3D](https://en.wikipedia.org/wiki/Open_Inventor) OpenInventor clone started
-* 2000 \- [BeiDou](http://en.beidou.gov.cn/) Navigation system launched by China is first competitor to GPS, controlled by US DOD.
+* 2000 \- [BeiDou](http://en.beidou.gov.cn/) Navigation system launched by China is first competitor to GPS, which is controlled by US DOD. [BeiDou](https://en.wikipedia.org/wiki/BeiDou) enters test mode in 2011 and focuses on Asia-Pacific coverage
 * 2000 \- [R](https://en.wikipedia.org/wiki/R_(programming_language)) Version 1.0.0 released
 * 2000-11 \- [EO-1](https://en.wikipedia.org/wiki/Earth_Observing-1) satellite launched, carrying the Hyperion hyperspectral instrument, which will later release some of the first open hyperspectral data
 * 2001 \- [SciPy](https://en.wikipedia.org/wiki/SciPy)
-* 20001-05-02 \- [Selective Availability](https://www.gps.gov/selective-availability) is ordered disabled by Clinton, allowing civilian access to GPS fixes within 3m instead of 500m or more.
+* 2001-05-02 \- [Selective Availability](https://www.gps.gov/selective-availability) is ordered disabled by Clinton, allowing civilian access to GPS fixes within 3m instead of 500m or more.  Disabling [Selective Availability (SA)](https://en.wikipedia.org/wiki/Global_Positioning_System#Overview) for GPS \- [https://www.gps.gov/systems/gps/modernization/sa/](https://www.gps.gov/systems/gps/modernization/sa/) \- enabled positional accuracy for civilian and consumer services like emergency response, auto navigation, and delivery and tracking services.
 * 2001-05-03 \- Dave Ulmer places first box in the woods, posts coordinates on Usenet inviting others to find it. This quickly evolves into [Geocaching](https://www.geocaching.com/about/history.aspx), a game now played by millions. 
 * 2001 \- [SkyTruth](https://en.wikipedia.org/wiki/SkyTruth) founded
 * 2001 \- [Creative Commons License (CCL)](https://en.wikipedia.org/wiki/Creative_Commons_license) started
@@ -381,7 +379,6 @@ SPDX-License-Identifier: CC0-1.0
 * 2011 \- [Tōhoku earthquake and tsunami](https://en.wikipedia.org/wiki/2011_T%C5%8Dhoku_earthquake_and_tsunami) \- [Fukushima nuclear accident](https://en.wikipedia.org/wiki/Fukushima_nuclear_accident)
 * 2011 \- [Point Data Abstraction Library (PDAL)](https://github.com/PDAL/PDAL) initial release
 * 2011 \- Earth Engine graduates from Google Labs to [google.org](http://google.org)
-* 2011 \- [Galileo] begins launch of European-governed satellite navigatino system
 * 2011 \- [Visible Infrared Imaging Radiometer Suite (VIIRS)](https://en.wikipedia.org/wiki/Visible_Infrared_Imaging_Radiometer_Suite) on Suomi NPP launched
 * 2011 \- [IPython Notebook](https://en.wikipedia.org/wiki/Project_Jupyter) first release
 * 2011 \- [Carto / CartoDB](https://en.wikipedia.org/wiki/Carto_\(company\))
